@@ -1,2 +1,2 @@
-# type-faster
+# Type Faster
 Application to improve typing
