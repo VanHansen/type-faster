@@ -1,8 +1,4 @@
-# Type Faster
-
-Application to learn typing in
-
-## Vite project install
+## Usage
 
 ```bash
 $ npm install # or pnpm install or yarn install

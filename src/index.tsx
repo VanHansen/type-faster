@@ -1,8 +1,5 @@
-/* @refresh reload */
-import { render } from '@solidjs/web'
-import './index.css'
-import App from './App.tsx'
+import { render } from "@solidjs/web";
+import App from "./App";
+import "./styles/global.css";
 
-const root = document.getElementById('root')
-
-render(() => <App />, root!)
+render(() => <App />, document.getElementById("root")!);
